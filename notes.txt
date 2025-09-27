@@ -1,0 +1,6 @@
+navbar
+home/ landing page
+about
+blogs
+pricing 
+footer
